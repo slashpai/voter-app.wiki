@@ -48,13 +48,13 @@
         spec:
         containers:
         - image: voter-app:v1
-            name: voter-app
-            env:
-            - name: VOTER_REDIS_ADDR
+          name: voter-app
+          env:
+          - name: VOTER_REDIS_ADDR
             value: "redis:6379"
-            - name: VOTER_REDIS_PASSWORD
+          - name: VOTER_REDIS_PASSWORD
             value: ''
-            - name: VOTER_REDIS_DB
+          - name: VOTER_REDIS_DB
             value: "0"
     ```
 
